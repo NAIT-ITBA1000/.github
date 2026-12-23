@@ -16,7 +16,14 @@ NAIT lists no prerequisite courses for ITBA1000. The course is available through
 flowchart TD
     program["IT Business Analysis program"] --> course["ITBA1000 · Professionalism for IT Business Analysis I<br/>No prerequisite courses"]
     openStudies["Open Studies"] --> course
+    course --> ITBA1500["ITBA1500"]
+    course --> ITBA2505["ITBA2505"]
 ```
+
+## Courses that require ITBA1000
+
+- [ITBA1500 · Professionalism for IT Business Analysis II](https://github.com/NAIT-ITBA1500)
+- [ITBA2505 · Elicitation and Collaboration](https://github.com/NAIT-ITBA2505)
 
 ## ITBA links
 
